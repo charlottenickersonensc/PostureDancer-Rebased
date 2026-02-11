@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# JavaScript
+node_modules/
+frontend/dist/
+frontend/tsconfig.tsbuildinfo
+
+# OS / tooling
+.DS_Store
